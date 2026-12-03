@@ -1,0 +1,16 @@
+# Combined dependencies for the Health Diabetes project
+
+# Backend
+fastapi
+uvicorn[standard]
+joblib
+scikit-learn
+numpy
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# ML model training
+pandas
